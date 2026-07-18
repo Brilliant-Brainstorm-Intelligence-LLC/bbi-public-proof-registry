@@ -1,0 +1,53 @@
+name: Weekly Freshness Audit
+
+on:
+  schedule:
+    # 15:17 UTC Mondays — avoid top-of-hour congestion
+    - cron: '17 15 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+  pull-requests: write
+
+concurrency:
+  group: registry-weekly
+  cancel-in-progress: false
+
+jobs:
+  freshness:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: Install
+        run: npm ci
+
+      - name: Public Proof Gate
+        run: npm run gate
+
+      - name: Check surface drift
+        id: drift
+        continue-on-error: true
+        run: npm run sync:check
+
+      - name: Open sync PRs when drift detected
+        if: steps.drift.outcome == 'failure'
+        env:
+          GH_TOKEN: ${{ secrets.PUBLIC_PROOF_SYNC_TOKEN || github.token }}
+        run: |
+          if [ -z "${{ secrets.PUBLIC_PROOF_SYNC_TOKEN }}" ]; then
+            gh issue create \
+              --title "Public surface metadata drift detected" \
+              --body "Weekly freshness audit found README AUTO-section drift, but PUBLIC_PROOF_SYNC_TOKEN is not configured. Run locally: npm run sync:pr" || true
+            exit 0
+          fi
+          npm run sync:pr

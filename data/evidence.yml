@@ -1,0 +1,33 @@
+version: 1
+evidence:
+  - id: portfolio-live
+    label: Live technical portfolio
+    url: https://tmgilliam.github.io
+    kind: site
+    visibility: Public
+    last_verified: 2026-07-18
+    public_proof_gate: Passed
+
+  - id: portfolio-release
+    label: Portfolio release v0.1.0
+    url: https://github.com/Tmgilliam/tmgilliam.github.io/releases/tag/v0.1.0
+    kind: release
+    visibility: Public
+    last_verified: 2026-07-18
+    public_proof_gate: Passed
+
+  - id: diagnostic-release
+    label: AI Readiness Diagnostic release v0.1.0
+    url: https://github.com/Brilliant-Brainstorm-Intelligence-LLC/bbi-ai-readiness-diagnostic-kit/releases/tag/v0.1.0
+    kind: release
+    visibility: Public
+    last_verified: 2026-07-18
+    public_proof_gate: Passed
+
+  - id: speaking-page
+    label: Speaking, Workshops & Advisory page
+    url: https://tmgilliam.github.io/speaking
+    kind: site
+    visibility: Public
+    last_verified: 2026-07-18
+    public_proof_gate: Passed

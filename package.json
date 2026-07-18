@@ -1,0 +1,21 @@
+{
+  "name": "bbi-public-proof-registry",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Approved public-facts registry for BBI and personal public surfaces.",
+  "scripts": {
+    "validate": "node scripts/validate-registry.mjs && node scripts/validate-claims.mjs && node scripts/privacy-scan.mjs",
+    "validate:urls": "node scripts/validate-public-urls.mjs",
+    "gate": "npm run validate && npm run validate:urls",
+    "generate": "node scripts/generate-readme-block.mjs personal-profile && node scripts/generate-readme-block.mjs organization-profile",
+    "sync:check": "node scripts/sync-surfaces.mjs --check",
+    "sync:pr": "node scripts/sync-surfaces.mjs --create-pr"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "js-yaml": "^4.1.0"
+  }
+}

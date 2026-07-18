@@ -1,0 +1,51 @@
+version: 1
+public_links:
+  - id: personal-github
+    label: GitHub
+    url: https://github.com/Tmgilliam
+    visibility: Public
+    approved_for:
+      - personal-profile
+      - personal-pages
+
+  - id: linkedin
+    label: LinkedIn
+    url: https://www.linkedin.com/in/drtatianna-dba
+    visibility: Public
+    approved_for:
+      - personal-profile
+      - personal-pages
+
+  - id: bbi-org
+    label: Brilliant Brainstorm Intelligence on GitHub
+    url: https://github.com/Brilliant-Brainstorm-Intelligence-LLC
+    visibility: Public
+    approved_for:
+      - personal-profile
+      - personal-pages
+      - organization-profile
+      - organization-pages
+
+  - id: bbi-edge
+    label: BBI Edge
+    url: https://bbiedge.com
+    visibility: Public
+    approved_for:
+      - personal-profile
+      - personal-pages
+      - organization-profile
+      - organization-pages
+
+  - id: portfolio
+    label: Technical Portfolio
+    url: https://tmgilliam.github.io
+    visibility: Public
+    approved_for:
+      - personal-profile
+      - personal-pages
+      - organization-profile
+      - organization-pages
+
+  # ROADMAP_VISIBILITY_UI_REQUIRED:
+  # Project https://github.com/orgs/Brilliant-Brainstorm-Intelligence-LLC/projects/1
+  # is currently not anonymously accessible. Do not auto-publish until public:true.

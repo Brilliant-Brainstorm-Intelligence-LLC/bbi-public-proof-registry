@@ -1,0 +1,41 @@
+version: 1
+articles:
+  - id: evidence-before-implementation
+    title: Evidence Before Implementation
+    status: Published
+    visibility: Public
+    url: https://tmgilliam.github.io/blog/evidence-before-implementation
+    summary: >-
+      Why AI programs should pass an evidence gate before model or vendor
+      selection, and how the BBI diagnostic kit operationalizes that discipline.
+    related_project_ids:
+      - ai-readiness-diagnostic
+    last_verified: 2026-07-18
+    public_proof_gate: Passed
+    approved_for:
+      - personal-profile
+      - personal-pages
+      - organization-pages
+
+  - id: human-approval-agent-execution
+    title: Designing Human Approval into Agent Execution
+    status: Draft
+    visibility: Public
+    url: null
+    summary: Draft article — not published; do not present as live writing.
+    related_project_ids:
+      - governed-agent-execution-patterns
+    last_verified: 2026-07-18
+    public_proof_gate: Not Started
+    approved_for: []
+
+  - id: erp-transformations-ai-adoption
+    title: What ERP Transformations Teach Us About AI Adoption
+    status: Draft
+    visibility: Public
+    url: null
+    summary: Draft article — not published; do not present as live writing.
+    related_project_ids: []
+    last_verified: 2026-07-18
+    public_proof_gate: Not Started
+    approved_for: []

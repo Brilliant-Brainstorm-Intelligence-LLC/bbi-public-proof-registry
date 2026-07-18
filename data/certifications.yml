@@ -1,0 +1,15 @@
+version: 1
+certifications:
+  - id: azure-az-305
+    title: Microsoft Azure Solutions Architect Expert (AZ-305)
+    status: Completed
+    visibility: Public
+    verification_note: Listed only as completed AZ-305. No unverified AWS certifications.
+    evidence_urls:
+      - https://tmgilliam.github.io/docs/certifications/azure-architect
+    last_verified: 2026-07-18
+    public_proof_gate: Passed
+    approved_for:
+      - personal-profile
+      - personal-pages
+    # Narrative expansion of certification claims requires human approval.

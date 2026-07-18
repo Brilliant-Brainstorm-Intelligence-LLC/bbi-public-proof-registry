@@ -1,0 +1,95 @@
+# Approved public project facts only. No private paths, clients, or BBIOS internals.
+version: 1
+projects:
+  - id: tmgilliam-github-io
+    title: Dr. Tatianna Gilliam Technical Portfolio
+    status: Released
+    visibility: Public
+    public_summary: >-
+      Executive technical portfolio for enterprise AI, cloud architecture,
+      ERP transformation, and governed systems.
+    repository_url: https://github.com/Tmgilliam/tmgilliam.github.io
+    release_url: https://github.com/Tmgilliam/tmgilliam.github.io/releases/tag/v0.1.0
+    demo_url: https://tmgilliam.github.io
+    evidence_urls:
+      - https://tmgilliam.github.io
+      - https://github.com/Tmgilliam/tmgilliam.github.io/releases/tag/v0.1.0
+    last_verified: 2026-07-18
+    public_proof_gate: Passed
+    approved_for:
+      - personal-profile
+      - personal-pages
+      - organization-profile
+      - organization-pages
+    recruiter_signals:
+      - GitHub Pages production site
+      - CI, CodeQL, and Scorecard workflows
+      - Public Proof Gate documentation
+
+  - id: ai-readiness-diagnostic
+    title: BBI AI Readiness Diagnostic Kit
+    status: Released
+    visibility: Public
+    public_summary: >-
+      Evidence-first toolkit for assessing AI business value, data readiness,
+      human oversight, governance, delivery readiness, and evidence quality.
+    repository_url: https://github.com/Brilliant-Brainstorm-Intelligence-LLC/bbi-ai-readiness-diagnostic-kit
+    release_url: https://github.com/Brilliant-Brainstorm-Intelligence-LLC/bbi-ai-readiness-diagnostic-kit/releases/tag/v0.1.0
+    evidence_urls:
+      - https://github.com/Brilliant-Brainstorm-Intelligence-LLC/bbi-ai-readiness-diagnostic-kit
+      - https://github.com/Brilliant-Brainstorm-Intelligence-LLC/bbi-ai-readiness-diagnostic-kit/releases/tag/v0.1.0
+      - https://tmgilliam.github.io/docs/enterprise-ai/ai-readiness-diagnostic
+    last_verified: 2026-07-18
+    public_proof_gate: Passed
+    approved_for:
+      - personal-profile
+      - personal-pages
+      - organization-profile
+      - organization-pages
+    recruiter_signals:
+      - Public Apache-2.0 release
+      - CI across Python 3.11–3.14
+      - Explicit governance boundaries
+
+  - id: erp-ai-delay-risk
+    title: ERP AI Delay Risk
+    status: Active
+    visibility: Public
+    public_summary: >-
+      Portfolio machine-learning system for operational delay-risk prediction,
+      including feature engineering, evaluation, and API delivery patterns.
+    repository_url: https://github.com/Tmgilliam/erp-ai-delay-risk
+    release_url: null
+    evidence_urls:
+      - https://github.com/Tmgilliam/erp-ai-delay-risk
+      - https://tmgilliam.github.io/docs/ai-ml-systems/erp-delay-risk
+    last_verified: 2026-07-18
+    public_proof_gate: In Review
+    approved_for:
+      - personal-profile
+      - personal-pages
+    recruiter_signals:
+      - Public portfolio artifact
+      - Related containerized inference repository
+    notes: >-
+      Not presented as a production commercial product until public-proof audit
+      passes. No release URL until a release exists.
+
+  - id: governed-agent-execution-patterns
+    title: Governed Agent Execution Patterns
+    status: Planned
+    visibility: Public
+    public_summary: >-
+      Planned public reference for authorization, evidence boundaries, tool
+      permissions, execution receipts, verification, and escalation.
+    repository_url: null
+    release_url: null
+    evidence_urls:
+      - https://tmgilliam.github.io/docs/enterprise-ai/governed-agent-systems
+    last_verified: 2026-07-18
+    public_proof_gate: Not Started
+    approved_for:
+      - personal-profile
+      - organization-profile
+    recruiter_signals:
+      - Planned public reference — not released

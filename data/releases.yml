@@ -1,0 +1,29 @@
+version: 1
+releases:
+  - id: portfolio-v0-1-0
+    project_id: tmgilliam-github-io
+    tag: v0.1.0
+    title: MTP recruiter portfolio and executive technical hub
+    url: https://github.com/Tmgilliam/tmgilliam.github.io/releases/tag/v0.1.0
+    published_at: 2026-07-18
+    visibility: Public
+    public_proof_gate: Passed
+    approved_for:
+      - personal-profile
+      - personal-pages
+      - organization-profile
+      - organization-pages
+
+  - id: ai-readiness-v0-1-0
+    project_id: ai-readiness-diagnostic
+    tag: v0.1.0
+    title: Evidence-first AI readiness diagnostic
+    url: https://github.com/Brilliant-Brainstorm-Intelligence-LLC/bbi-ai-readiness-diagnostic-kit/releases/tag/v0.1.0
+    published_at: 2026-07-18
+    visibility: Public
+    public_proof_gate: Passed
+    approved_for:
+      - personal-profile
+      - personal-pages
+      - organization-profile
+      - organization-pages

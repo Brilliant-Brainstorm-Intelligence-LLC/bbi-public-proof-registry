@@ -1,0 +1,24 @@
+version: 1
+# Metadata only. Availability and offer language require human approval — never auto-publish.
+speaking_topics:
+  - id: evidence-before-implementation-topic
+    title: Evidence Before Implementation
+    status: Limited
+    visibility: Public
+    page_url: https://tmgilliam.github.io/speaking
+    last_verified: 2026-07-18
+    public_proof_gate: Passed
+    approved_for:
+      - personal-pages
+    auto_publish_narrative: false
+
+  - id: human-authority-by-design
+    title: Human Authority by Design
+    status: Limited
+    visibility: Public
+    page_url: https://tmgilliam.github.io/speaking
+    last_verified: 2026-07-18
+    public_proof_gate: Passed
+    approved_for:
+      - personal-pages
+    auto_publish_narrative: false
