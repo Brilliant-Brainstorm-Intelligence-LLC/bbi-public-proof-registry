@@ -49,3 +49,10 @@ public_links:
   # ROADMAP_VISIBILITY_UI_REQUIRED:
   # Project https://github.com/orgs/Brilliant-Brainstorm-Intelligence-LLC/projects/1
   # is currently not anonymously accessible. Do not auto-publish until public:true.
+  - id: distributor-reconciliation
+    label: Distributor shipment reconciliation (AWS replay case)
+    url: https://github.com/Tmgilliam/tmgilliam.github.io/blob/1d0f8f939bd4fbe83e994f2c0590353802103836/docs/02-erp-transformation/distributor-reconciliation.mdx
+    visibility: Public
+    approved_for:
+      - organization-profile
+      - organization-pages
